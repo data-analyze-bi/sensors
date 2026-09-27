@@ -1,0 +1,49 @@
+{
+  "measured_at": "2026-09-27T16:49:27.071290+00:00",
+  "clickhouse_version": "25.9.2.1",
+  "os": "Darwin",
+  "architecture": "arm64",
+  "scope": "synthetic SQL semantics only; no SDK ingestion or throughput claim",
+  "results": [
+    {
+      "file": "funnel.sql",
+      "passed": true,
+      "sha256": "01c86edb4274e85e793968cdb231d320ecee4512e731f9033255f927560e96ff",
+      "expected": "u1\t3\nu2\t1\nu3\t1\n",
+      "actual": "u1\t3\nu2\t1\nu3\t1\n",
+      "error": ""
+    },
+    {
+      "file": "retention.sql",
+      "passed": true,
+      "sha256": "482e03539d60832b2e36b35c6e075d2556e492cea442af73216cf91321a03b81",
+      "expected": "2026-09-01\t2\t2\t1\t100\t50\n2026-09-02\t1\t0\t0\t0\t0\n",
+      "actual": "2026-09-01\t2\t2\t1\t100\t50\n2026-09-02\t1\t0\t0\t0\t0\n",
+      "error": ""
+    },
+    {
+      "file": "funnel-edge-cases.sql",
+      "passed": true,
+      "sha256": "06e02a62b8107d7ae4b8e471607243b2d02eaabce25d71975db4d7385741f1db",
+      "expected": "boundary\t3\nduplicate\t3\noutside\t2\nunordered_input\t3\nwrong_order\t1\n",
+      "actual": "boundary\t3\nduplicate\t3\noutside\t2\nunordered_input\t3\nwrong_order\t1\n",
+      "error": ""
+    },
+    {
+      "file": "funnel-strict.sql",
+      "passed": true,
+      "sha256": "7a6d88c40dd41acc548e03fdd48829a72d38fbdb36136afc8195d159df26294c",
+      "expected": "equal_time\t1\nincreasing\t3\n",
+      "actual": "equal_time\t1\nincreasing\t3\n",
+      "error": ""
+    },
+    {
+      "file": "retention-edge-cases.sql",
+      "passed": true,
+      "sha256": "4f0e4b427dd82f1690a95ea59a074ac9debafbbfad78b8542053a36e1ea31b60",
+      "expected": "2026-09-01\t2\t1\t1\n2026-09-08\t1\t1\t\\N\n",
+      "actual": "2026-09-01\t2\t1\t1\n2026-09-08\t1\t1\t\\N\n",
+      "error": ""
+    }
+  ]
+}
